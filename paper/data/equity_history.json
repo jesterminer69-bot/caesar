@@ -69227,6 +69227,42 @@
       "last_processed_candle_utc": "2026-11-14T08:05:00Z",
       "slippage_paid": 0.0,
       "timestamp_utc": "2026-11-14T08:10:47Z"
+    },
+    {
+      "cash": 5861.177467,
+      "deployed": 3049.791438,
+      "equity": 8910.968905,
+      "fees_paid": 507.05781,
+      "last_processed_candle_utc": "2026-11-14T08:10:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-11-14T08:15:47Z"
+    },
+    {
+      "cash": 5849.455112,
+      "deployed": 3066.556253,
+      "equity": 8916.011365,
+      "fees_paid": 507.088288,
+      "last_processed_candle_utc": "2026-11-14T08:15:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-11-14T08:20:47Z"
+    },
+    {
+      "cash": 5849.455112,
+      "deployed": 3064.435275,
+      "equity": 8913.890387,
+      "fees_paid": 507.088288,
+      "last_processed_candle_utc": "2026-11-14T08:20:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-11-14T08:25:46Z"
+    },
+    {
+      "cash": 5849.455112,
+      "deployed": 3066.168836,
+      "equity": 8915.623948,
+      "fees_paid": 507.088288,
+      "last_processed_candle_utc": "2026-11-14T08:25:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-11-14T08:30:47Z"
     }
   ],
   "schema": "pmv5_caesar_equity_history_0_1_0"
