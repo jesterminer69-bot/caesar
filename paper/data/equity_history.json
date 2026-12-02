@@ -71045,6 +71045,69 @@
       "last_processed_candle_utc": "2026-12-02T00:55:00Z",
       "slippage_paid": 0.0,
       "timestamp_utc": "2026-12-02T01:00:45Z"
+    },
+    {
+      "cash": 8653.842974,
+      "deployed": 72.389455,
+      "equity": 8726.232429,
+      "fees_paid": 572.902283,
+      "last_processed_candle_utc": "2026-12-02T01:00:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-02T01:05:45Z"
+    },
+    {
+      "cash": 8653.842974,
+      "deployed": 72.184542,
+      "equity": 8726.027516,
+      "fees_paid": 572.902283,
+      "last_processed_candle_utc": "2026-12-02T01:05:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-02T01:10:44Z"
+    },
+    {
+      "cash": 8653.842974,
+      "deployed": 72.082275,
+      "equity": 8725.925249,
+      "fees_paid": 572.902283,
+      "last_processed_candle_utc": "2026-12-02T01:10:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-02T01:15:47Z"
+    },
+    {
+      "cash": 8653.842974,
+      "deployed": 72.171935,
+      "equity": 8726.014909,
+      "fees_paid": 572.902283,
+      "last_processed_candle_utc": "2026-12-02T01:15:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-02T01:20:44Z"
+    },
+    {
+      "cash": 8653.842974,
+      "deployed": 72.142717,
+      "equity": 8725.98569,
+      "fees_paid": 572.902283,
+      "last_processed_candle_utc": "2026-12-02T01:20:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-02T01:25:45Z"
+    },
+    {
+      "cash": 8653.842974,
+      "deployed": 72.174606,
+      "equity": 8726.01758,
+      "fees_paid": 572.902283,
+      "last_processed_candle_utc": "2026-12-02T01:25:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-02T01:30:45Z"
+    },
+    {
+      "cash": 8653.842974,
+      "deployed": 72.143265,
+      "equity": 8725.986239,
+      "fees_paid": 572.902283,
+      "last_processed_candle_utc": "2026-12-02T01:30:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-02T01:35:45Z"
     }
   ],
   "schema": "pmv5_caesar_equity_history_0_1_0"
