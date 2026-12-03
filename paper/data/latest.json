@@ -2,7 +2,7 @@
   "bot_started_at_utc": "2026-06-22T22:55:28Z",
   "coins": [
     {
-      "apr_estimate_pct": 3.5317,
+      "apr_estimate_pct": 3.5313,
       "avg_10d": "BULL_PULLBACK_RESET (56%)",
       "avg_3d": "BULL_PULLBACK_RESET (56%)",
       "buys": 11,
@@ -24,7 +24,7 @@
       "total_pnl_usd": 157.7676
     },
     {
-      "apr_estimate_pct": -0.834,
+      "apr_estimate_pct": -0.8338,
       "avg_10d": "UNKNOWN_SIDE (33%)",
       "avg_3d": "UNKNOWN_SIDE (33%)",
       "buys": 18,
@@ -46,7 +46,7 @@
       "total_pnl_usd": -37.2537
     },
     {
-      "apr_estimate_pct": -3.4399,
+      "apr_estimate_pct": -3.4395,
       "avg_10d": "UNKNOWN_SIDE (44%)",
       "avg_3d": "UNKNOWN_SIDE (44%)",
       "buys": 21,
@@ -68,7 +68,7 @@
       "total_pnl_usd": -153.6646
     },
     {
-      "apr_estimate_pct": -1.5092,
+      "apr_estimate_pct": -1.509,
       "avg_10d": "UNKNOWN_SIDE (65%)",
       "avg_3d": "UNKNOWN_SIDE (65%)",
       "buys": 22,
@@ -90,7 +90,7 @@
       "total_pnl_usd": -67.416
     },
     {
-      "apr_estimate_pct": -3.2422,
+      "apr_estimate_pct": -3.2417,
       "avg_10d": "UNKNOWN_SIDE (58%)",
       "avg_3d": "UNKNOWN_SIDE (58%)",
       "buys": 23,
@@ -112,7 +112,7 @@
       "total_pnl_usd": -144.8317
     },
     {
-      "apr_estimate_pct": -16.3343,
+      "apr_estimate_pct": -16.3323,
       "avg_10d": "NEUTRAL_CHOP_COIL (30%)",
       "avg_3d": "NEUTRAL_CHOP_COIL (30%)",
       "buys": 28,
@@ -134,7 +134,7 @@
       "total_pnl_usd": -729.6776
     },
     {
-      "apr_estimate_pct": 5.2553,
+      "apr_estimate_pct": 5.2547,
       "avg_10d": "UNKNOWN_DOWN (60%)",
       "avg_3d": "UNKNOWN_DOWN (60%)",
       "buys": 21,
@@ -200,7 +200,7 @@
       "rows": 5577
     }
   },
-  "generated_at_utc": "2026-12-03T00:08:08Z",
+  "generated_at_utc": "2026-12-03T00:38:11Z",
   "last_processed_candle_utc": "2026-12-02T05:25:00Z",
   "mode": "PAPER",
   "notes": [
@@ -215,7 +215,7 @@
     "wallet_state": "C:\\Users\\marcg\\Documents\\kraken-bot\\profit-monkey-v5\\data\\caesar\\paper\\wallet_state.json"
   },
   "summary": {
-    "apr_estimate_pct": -28.508558,
+    "apr_estimate_pct": -28.50491,
     "buys": 144,
     "cash": 8636.535288,
     "current_drawdown_pct": -17.450052,
