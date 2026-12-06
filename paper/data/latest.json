@@ -2,7 +2,7 @@
   "bot_started_at_utc": "2026-06-22T22:55:28Z",
   "coins": [
     {
-      "apr_estimate_pct": 3.4674,
+      "apr_estimate_pct": 3.467,
       "avg_10d": "BULL_PULLBACK_RESET (56%)",
       "avg_3d": "Not enough data",
       "buys": 11,
@@ -24,7 +24,7 @@
       "total_pnl_usd": 157.7676
     },
     {
-      "apr_estimate_pct": -0.8188,
+      "apr_estimate_pct": -0.8187,
       "avg_10d": "UNKNOWN_SIDE (33%)",
       "avg_3d": "Not enough data",
       "buys": 18,
@@ -46,7 +46,7 @@
       "total_pnl_usd": -37.2537
     },
     {
-      "apr_estimate_pct": -3.3772,
+      "apr_estimate_pct": -3.3768,
       "avg_10d": "UNKNOWN_SIDE (44%)",
       "avg_3d": "Not enough data",
       "buys": 21,
@@ -68,7 +68,7 @@
       "total_pnl_usd": -153.6646
     },
     {
-      "apr_estimate_pct": -1.4817,
+      "apr_estimate_pct": -1.4815,
       "avg_10d": "UNKNOWN_SIDE (65%)",
       "avg_3d": "Not enough data",
       "buys": 22,
@@ -90,7 +90,7 @@
       "total_pnl_usd": -67.416
     },
     {
-      "apr_estimate_pct": -3.1831,
+      "apr_estimate_pct": -3.1827,
       "avg_10d": "UNKNOWN_SIDE (58%)",
       "avg_3d": "Not enough data",
       "buys": 23,
@@ -112,7 +112,7 @@
       "total_pnl_usd": -144.8317
     },
     {
-      "apr_estimate_pct": -16.0368,
+      "apr_estimate_pct": -16.0347,
       "avg_10d": "NEUTRAL_CHOP_COIL (30%)",
       "avg_3d": "Not enough data",
       "buys": 28,
@@ -134,7 +134,7 @@
       "total_pnl_usd": -729.6776
     },
     {
-      "apr_estimate_pct": 5.1596,
+      "apr_estimate_pct": 5.1589,
       "avg_10d": "UNKNOWN_DOWN (60%)",
       "avg_3d": "Not enough data",
       "buys": 21,
@@ -200,7 +200,7 @@
       "rows": 5577
     }
   },
-  "generated_at_utc": "2026-12-06T00:45:14Z",
+  "generated_at_utc": "2026-12-06T01:15:17Z",
   "last_processed_candle_utc": "2026-12-02T05:25:00Z",
   "mode": "PAPER",
   "notes": [
@@ -215,7 +215,7 @@
     "wallet_state": "C:\\Users\\marcg\\Documents\\kraken-bot\\profit-monkey-v5\\data\\caesar\\paper\\wallet_state.json"
   },
   "summary": {
-    "apr_estimate_pct": -27.989157,
+    "apr_estimate_pct": -27.985641,
     "buys": 144,
     "cash": 8636.535288,
     "current_drawdown_pct": -17.450052,
