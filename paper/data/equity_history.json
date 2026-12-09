@@ -71648,6 +71648,60 @@
       "last_processed_candle_utc": "2026-12-09T09:30:00Z",
       "slippage_paid": 0.0,
       "timestamp_utc": "2026-12-09T09:35:48Z"
+    },
+    {
+      "cash": 6419.526854,
+      "deployed": 2141.615169,
+      "equity": 8561.142023,
+      "fees_paid": 622.239605,
+      "last_processed_candle_utc": "2026-12-09T09:35:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-09T09:40:48Z"
+    },
+    {
+      "cash": 6419.526854,
+      "deployed": 2139.221191,
+      "equity": 8558.748045,
+      "fees_paid": 622.239605,
+      "last_processed_candle_utc": "2026-12-09T09:40:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-09T09:45:47Z"
+    },
+    {
+      "cash": 6419.526854,
+      "deployed": 2140.189542,
+      "equity": 8559.716395,
+      "fees_paid": 622.239605,
+      "last_processed_candle_utc": "2026-12-09T09:45:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-09T09:50:48Z"
+    },
+    {
+      "cash": 6419.526854,
+      "deployed": 2140.055049,
+      "equity": 8559.581902,
+      "fees_paid": 622.239605,
+      "last_processed_candle_utc": "2026-12-09T09:50:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-09T09:55:48Z"
+    },
+    {
+      "cash": 6419.526854,
+      "deployed": 2140.862008,
+      "equity": 8560.388861,
+      "fees_paid": 622.239605,
+      "last_processed_candle_utc": "2026-12-09T09:55:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-09T10:00:48Z"
+    },
+    {
+      "cash": 6419.526854,
+      "deployed": 2147.210084,
+      "equity": 8566.736938,
+      "fees_paid": 622.239605,
+      "last_processed_candle_utc": "2026-12-09T10:00:00Z",
+      "slippage_paid": 0.0,
+      "timestamp_utc": "2026-12-09T10:05:45Z"
     }
   ],
   "schema": "pmv5_caesar_equity_history_0_1_0"
