@@ -22476,6 +22476,19 @@
         "XRP": "BULL_IMPULSE_EXPANSION"
       },
       "timestamp_utc": "2026-12-09T19:08:56Z"
+    },
+    {
+      "last_processed_candle_utc": "2026-12-09T19:30:00Z",
+      "regimes": {
+        "ADA": "BULL_PULLBACK_RESET",
+        "BTC": "BULL_PULLBACK_RESET",
+        "DOGE": "UNKNOWN_SIDE",
+        "ETH": "BULL_IMPULSE_EXPANSION",
+        "LINK": "BULL_IMPULSE_EXPANSION",
+        "SOL": "UNKNOWN_UP",
+        "XRP": "BULL_IMPULSE_EXPANSION"
+      },
+      "timestamp_utc": "2026-12-09T19:39:02Z"
     }
   ],
   "schema": "pmv5_caesar_regime_history_0_1_0"
