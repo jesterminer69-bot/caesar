@@ -2,7 +2,7 @@
   "bot_started_at_utc": "2026-06-22T22:55:28Z",
   "coins": [
     {
-      "apr_estimate_pct": 3.2818,
+      "apr_estimate_pct": 3.2814,
       "avg_10d": "UNKNOWN_SIDE (29%)",
       "avg_3d": "UNKNOWN_SIDE (28%)",
       "buys": 13,
@@ -24,9 +24,9 @@
       "total_pnl_usd": 153.8523
     },
     {
-      "apr_estimate_pct": -1.8048,
+      "apr_estimate_pct": -1.8046,
       "avg_10d": "UNKNOWN_SIDE (42%)",
-      "avg_3d": "UNKNOWN_SIDE (46%)",
+      "avg_3d": "UNKNOWN_SIDE (47%)",
       "buys": 20,
       "champion": "ZIRA_AUTO_TRANS_R147_UNKNOWN_SIDE_03",
       "coin": "ETH",
@@ -46,9 +46,9 @@
       "total_pnl_usd": -84.6118
     },
     {
-      "apr_estimate_pct": -4.0893,
+      "apr_estimate_pct": -4.0888,
       "avg_10d": "UNKNOWN_SIDE (32%)",
-      "avg_3d": "UNKNOWN_DOWN (39%)",
+      "avg_3d": "UNKNOWN_DOWN (40%)",
       "buys": 24,
       "champion": "ZIRA_AUTO_TRANS_R002_UNKNOWN_DOWN_01",
       "coin": "SOL",
@@ -68,8 +68,8 @@
       "total_pnl_usd": -191.7105
     },
     {
-      "apr_estimate_pct": -1.9798,
-      "avg_10d": "UNKNOWN_SIDE (50%)",
+      "apr_estimate_pct": -1.993,
+      "avg_10d": "UNKNOWN_SIDE (51%)",
       "avg_3d": "UNKNOWN_SIDE (43%)",
       "buys": 26,
       "champion": "ZIRA_AUTO_TRANS_R147_UNKNOWN_SIDE_03",
@@ -79,18 +79,18 @@
       "entry": 0.047753,
       "fees_usd": 109.4101,
       "has_position": true,
-      "last": 0.047437,
-      "note": "held pnl=-0.662%",
-      "open_pnl_pct": -0.66,
-      "open_pnl_usd": -0.7536,
-      "position_value_usd": 112.91,
+      "last": 0.047171,
+      "note": "held pnl=-1.218%",
+      "open_pnl_pct": -1.22,
+      "open_pnl_usd": -1.3836,
+      "position_value_usd": 112.28,
       "realized_pnl_usd": -92.0628,
       "sells": 28,
       "slippage_usd": 0.0,
-      "total_pnl_usd": -92.8164
+      "total_pnl_usd": -93.4464
     },
     {
-      "apr_estimate_pct": -2.7459,
+      "apr_estimate_pct": -2.7456,
       "avg_10d": "UNKNOWN_SIDE (36%)",
       "avg_3d": "NEUTRAL_CHOP_COIL (34%)",
       "buys": 26,
@@ -112,7 +112,7 @@
       "total_pnl_usd": -128.7315
     },
     {
-      "apr_estimate_pct": -16.4218,
+      "apr_estimate_pct": -16.4198,
       "avg_10d": "BULL_PULLBACK_RESET (30%)",
       "avg_3d": "BULL_PULLBACK_RESET (33%)",
       "buys": 31,
@@ -134,9 +134,9 @@
       "total_pnl_usd": -769.8719
     },
     {
-      "apr_estimate_pct": 3.9718,
+      "apr_estimate_pct": 3.9538,
       "avg_10d": "UNKNOWN_DOWN (30%)",
-      "avg_3d": "UNKNOWN_SIDE (23%)",
+      "avg_3d": "UNKNOWN_SIDE (24%)",
       "buys": 25,
       "champion": "ZIRA_AUTO_TRANS_R147_UNKNOWN_SIDE_03",
       "coin": "LINK",
@@ -145,63 +145,63 @@
       "entry": 7.29461,
       "fees_usd": 107.965,
       "has_position": true,
-      "last": 7.25487,
-      "note": "held pnl=-0.545%",
-      "open_pnl_pct": -0.54,
-      "open_pnl_usd": -0.609,
-      "position_value_usd": 111.93,
+      "last": 7.20178,
+      "note": "held pnl=-1.273%",
+      "open_pnl_pct": -1.27,
+      "open_pnl_usd": -1.429,
+      "position_value_usd": 111.11,
       "realized_pnl_usd": 186.8106,
       "sells": 28,
       "slippage_usd": 0.0,
-      "total_pnl_usd": 186.2016
+      "total_pnl_usd": 185.3816
     }
   ],
   "data_health": {
     "ADA": {
       "gaps": 4,
       "kraken_recent": 720,
-      "latest": "2026-12-11T01:35:00Z",
-      "rows": 6790
+      "latest": "2026-12-11T02:05:00Z",
+      "rows": 6796
     },
     "BTC": {
       "gaps": 4,
       "kraken_recent": 720,
-      "latest": "2026-12-11T01:35:00Z",
-      "rows": 6790
+      "latest": "2026-12-11T02:05:00Z",
+      "rows": 6796
     },
     "DOGE": {
       "gaps": 4,
       "kraken_recent": 720,
-      "latest": "2026-12-11T01:35:00Z",
-      "rows": 6790
+      "latest": "2026-12-11T02:05:00Z",
+      "rows": 6796
     },
     "ETH": {
       "gaps": 4,
       "kraken_recent": 720,
-      "latest": "2026-12-11T01:35:00Z",
-      "rows": 6790
+      "latest": "2026-12-11T02:05:00Z",
+      "rows": 6796
     },
     "LINK": {
       "gaps": 4,
       "kraken_recent": 720,
-      "latest": "2026-12-11T01:35:00Z",
-      "rows": 6790
+      "latest": "2026-12-11T02:05:00Z",
+      "rows": 6796
     },
     "SOL": {
       "gaps": 4,
       "kraken_recent": 720,
-      "latest": "2026-12-11T01:35:00Z",
-      "rows": 6790
+      "latest": "2026-12-11T02:05:00Z",
+      "rows": 6796
     },
     "XRP": {
       "gaps": 4,
       "kraken_recent": 720,
-      "latest": "2026-12-11T01:35:00Z",
-      "rows": 6790
+      "latest": "2026-12-11T02:05:00Z",
+      "rows": 6796
     }
   },
-  "generated_at_utc": "2026-12-11T01:42:35Z",
-  "last_processed_candle_utc": "2026-12-11T01:35:00Z",
+  "generated_at_utc": "2026-12-11T02:12:38Z",
+  "last_processed_candle_utc": "2026-12-11T02:05:00Z",
   "mode": "PAPER",
   "notes": [
     "Public-safe display rounds most balances/position values.",
@@ -215,12 +215,12 @@
     "wallet_state": "C:\\Users\\marcg\\Documents\\kraken-bot\\profit-monkey-v5\\data\\caesar\\paper\\wallet_state.json"
   },
   "summary": {
-    "apr_estimate_pct": -32.848384,
+    "apr_estimate_pct": -32.875325,
     "buys": 165,
     "cash": 8235.194813,
-    "current_drawdown_pct": -19.970615,
-    "current_equity": 8460.031256,
-    "deployed": 224.836443,
+    "current_drawdown_pct": -19.984341,
+    "current_equity": 8458.580246,
+    "deployed": 223.385433,
     "fees_paid": 652.023461,
     "max_drawdown_pct": -20.524724,
     "next_reward_check": "2026-12-13T20:35:00Z",
@@ -230,7 +230,7 @@
     "sells": 182,
     "slippage_paid": 0.0,
     "starting_equity": 10000.0,
-    "total_return_pct": -15.399687,
+    "total_return_pct": -15.414198,
     "trade_count": 347,
     "usdc_credited_rewards": 39.746059
   },
