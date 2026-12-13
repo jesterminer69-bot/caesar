@@ -24881,6 +24881,19 @@
         "XRP": "NEUTRAL_CHOP_COIL"
       },
       "timestamp_utc": "2026-12-13T15:41:11Z"
+    },
+    {
+      "last_processed_candle_utc": "2026-12-13T16:05:00Z",
+      "regimes": {
+        "ADA": "NEUTRAL_CHOP_COIL",
+        "BTC": "BEAR_RANGE_DISTRIBUTION",
+        "DOGE": "BEAR_RANGE_DISTRIBUTION",
+        "ETH": "NEUTRAL_CHOP_COIL",
+        "LINK": "NEUTRAL_CHOP_COIL",
+        "SOL": "UNKNOWN_SIDE",
+        "XRP": "NEUTRAL_CHOP_COIL"
+      },
+      "timestamp_utc": "2026-12-13T16:11:15Z"
     }
   ],
   "schema": "pmv5_caesar_regime_history_0_1_0"
