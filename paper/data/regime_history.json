@@ -25791,6 +25791,19 @@
         "XRP": "BEAR_TREND_CONTINUATION"
       },
       "timestamp_utc": "2026-12-31T19:29:12Z"
+    },
+    {
+      "last_processed_candle_utc": "2026-12-31T19:50:00Z",
+      "regimes": {
+        "ADA": "BEAR_TREND_CONTINUATION",
+        "BTC": "UNKNOWN_SIDE",
+        "DOGE": "NEUTRAL_CHOP_COIL",
+        "ETH": "NEUTRAL_CHOP_COIL",
+        "LINK": "UNKNOWN_DOWN",
+        "SOL": "UNKNOWN_UP",
+        "XRP": "BEAR_TREND_CONTINUATION"
+      },
+      "timestamp_utc": "2026-12-31T19:59:15Z"
     }
   ],
   "schema": "pmv5_caesar_regime_history_0_1_0"
