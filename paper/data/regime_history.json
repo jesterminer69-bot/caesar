@@ -25518,6 +25518,19 @@
         "XRP": "UNKNOWN_SIDE"
       },
       "timestamp_utc": "2026-12-31T08:57:46Z"
+    },
+    {
+      "last_processed_candle_utc": "2026-12-31T09:20:00Z",
+      "regimes": {
+        "ADA": "UNKNOWN_UP",
+        "BTC": "BULL_PULLBACK_RESET",
+        "DOGE": "BULL_PULLBACK_RESET",
+        "ETH": "BULL_IMPULSE_EXPANSION",
+        "LINK": "BULL_PULLBACK_RESET",
+        "SOL": "BULL_PULLBACK_RESET",
+        "XRP": "UNKNOWN_SIDE"
+      },
+      "timestamp_utc": "2026-12-31T09:27:50Z"
     }
   ],
   "schema": "pmv5_caesar_regime_history_0_1_0"
