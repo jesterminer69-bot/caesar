@@ -26090,6 +26090,19 @@
         "XRP": "UNKNOWN_DOWN"
       },
       "timestamp_utc": "2027-01-02T08:44:43Z"
+    },
+    {
+      "last_processed_candle_utc": "2027-01-02T09:05:00Z",
+      "regimes": {
+        "ADA": "UNKNOWN_DOWN",
+        "BTC": "BEAR_TREND_CONTINUATION",
+        "DOGE": "BEAR_TREND_CONTINUATION",
+        "ETH": "UNKNOWN_DOWN",
+        "LINK": "UNKNOWN_DOWN",
+        "SOL": "BEAR_TREND_CONTINUATION",
+        "XRP": "BEAR_RANGE_DISTRIBUTION"
+      },
+      "timestamp_utc": "2027-01-02T09:14:48Z"
     }
   ],
   "schema": "pmv5_caesar_regime_history_0_1_0"
